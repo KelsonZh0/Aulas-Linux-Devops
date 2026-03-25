@@ -1,0 +1,69 @@
+    1  do-release-upgrade
+    2  sudo apt update
+    3  git clone https://github.com/KelsonZh0/Aulas-Linux-Devops.git
+    4  cd Aulas-Linux-Devops/
+    5  echo "# Aulas-Linux-Devops" >> README.md
+    6  git init
+    7  git add README.md
+    8  git commit -m "first commit"
+    9  git config --global user
+   10  git config --global user.name KelsonZh0
+   11  git config --global user
+   12  git config --global --edit
+   13  git config --global 
+   14  git config --global user.name KelsonZh0
+   15  git config --global user.email kel180498@gmail.com
+   16  git commit -m "first commit"
+   17  git status
+   18  git branch --unset-upstream
+   19  git status
+   20  git commit -m "first commit"
+   21  echo "# Aulas-Linux-Devops" >> README.md
+   22  git add README.md
+   23  git status
+   24  git commit -m "first commit"
+   25  git pull
+   26  git branch -M main
+   27  git remote add origin https://github.com/KelsonZh0/Aulas-Linux-Devops.git
+   28  git push -u origin main
+   29  git push -u origin main
+   30  git push -u origin main
+   31  git checkout -b aula-01
+   32  git branch
+   33  pwd
+   34  mkdir dimdim_bank
+   35  cd dimdim_bank
+   36  ls -l
+   37  mkdir clientes transacoes relatorios backup logs
+   38  ls -l
+   39  cd clientes
+   40  touch cliente_001_joao_silva.txt cliente_002_maria_santos.txt cliente_003_pedro_oliveira.txt
+   41  cd ../transacoes
+   42  touch transacoes_janeiro_2025.txt transacoes_fevereiro_2025.txt
+   43  echo "João Silva - CPF: 123.456.789-00 - Conta: 12345-6 - Saldo: R$ 1.500,00" > ../clientes/cliente_001_joao_silva.txt
+   44  echo "Maria Santos - CPF: 987.654.321-00 - Conta: 98765-4 - Saldo: R$ 2.800,00" > ../clientes/cliente_002_maria_santos.txt 
+   45  echo "Pedro Oliveira - CPF: 456.789.123-00 - Conta: 45678-9 - Saldo: R$ 950,00" > ../clientes/cliente_003_pedro_oliveira.txt
+   46  echo "01/01/2025 - Transferência - João Silva -> Maria Santos - R$ 200,00" > transacoes_janeiro_2025.txt 
+   47  echo "02/01/2025 - Depósito - Pedro Oliveira - R$ 500,00" >> transacoes_janeiro_2025.txt 
+   48  echo "03/01/2025 - Saque - João Silva - R$ 100,00" >> transacoes_janeiro_2025.txt 
+   49  echo "15/02/2025 - PIX - Maria Santos -> Pedro Oliveira - R$ 150,00" > transacoes_fevereiro_2025.txt
+   50  cat transacoes_janeiro_2025.txt
+   51  cat ../clientes/cliente_001_joao_silva.txt
+   52  cp transacoes_janeiro_2025.txt ../backup/
+   53  cp ../clientes/cliente_001_joao_silva.txt ../backup/backup_cliente_001.txt
+   54  cd ../relatorios
+   55  mv ../transacoes/transacoes_fevereiro_2025.txt relatorio_mensal_fevereiro.txt
+   56  cd ../transações
+   57  cd ..
+   58  cd transacoes/
+   59  echo "05/01/2025 - Pagamento de Conta - João Silva - R$ 80,00" >> transacoes_janeiro_2025.txt 
+   60  echo "08/01/2025 - Transferência - Pedro Oliveira -> João Silva - R$ 300,00" >> transacoes_janeiro_2025.txt 
+   61  echo "12/01/2025 - Depósito - Maria Santos - R$ 1.200,00" >> transacoes_janeiro_2025.txt 
+   62  echo "18/01/2025 - Saque - Pedro Oliveira - R$ 200,00" >> transacoes_janeiro_2025.txt
+   63  echo "22/01/2025 - PIX - João Silva -> Maria Santos - R$ 450,00" >> transacoes_janeiro_2025.txt
+   64  echo "25/01/2025 - Pagamento de Boleto - Maria Santos - R$ 320,00" >> transacoes_janeiro_2025.txt 
+   65  echo "28/01/2025 - Transferência - Maria Santos -> Pedro Oliveira - R$ 180,00" >> transacoes_janeiro_2025.txt
+   66  tail -10 transacoes_janeiro_2025.txt
+   67  cd ..
+   68  history
+   69  history >comandos-aula-01-linux.txt
