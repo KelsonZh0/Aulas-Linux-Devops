@@ -1,0 +1,134 @@
+    1  sudo yum check-update
+    2  ls
+    3  mkdir Projects
+    4  ls
+    5  cd Projects/
+    6  cd..
+    7  cd ..
+    8  mkdir Backup
+    9  cd Projects/
+   10  mkdir Release
+   11  sudo apt-get install tree
+   12  Zendesk2907?
+   13  sudo apt-get install tree
+   14  sudo yum install tree
+   15  tree
+   16  cd ..
+   17  tree
+   18  ..rpm
+   19  git clone https://github.com/KelsonZh0/Aulas-Linux-Devops.git
+   20  cd ~
+   21  git clone https://github.com/KelsonZh0/Aulas-Linux-Devops.git
+   22  pwd
+   23  sudo yum install git -y
+   24  git clone https://github.com/KelsonZh0/Aulas-Linux-Devops.git
+   25  ls
+   26  cd Aulas-Linux-Devops/
+   27  ls
+   28  git branch
+   29  git checkout -b aula-03
+   30  git branch
+   31  tree
+   32  mkdir Projects
+   33  cd Projects/
+   34  cd ..
+   35  mkdir Backup
+   36  cd Projects/
+   37  mkdir Release
+   38  cd ..
+   39  tree
+   40  rmdir Release
+   41  cd Projects/
+   42  rmdir Release
+   43  ls
+   44  mkdir Release
+   45  ls
+   46  cs ^
+   47  cd ~
+   48  touch file1 file2 file3 file4
+   49  tree
+   50  cd Aulas-Linux-Devops/
+   51  touch file1 file2 file3 file4
+   52  tree
+   53  cp file1 Projects/Release/
+   54  cp file1 Projects/Release/file1b
+   55  tree
+   56  cd Projects/
+   57  rmdir Release/
+   58  rm -r Release/
+   59  ls
+   60  rm --help
+   61  mkdir Release
+   62  cd ..
+   63  touch file4b file4c
+   64  tree
+   65  ls file4?
+   66  ls ?ile1
+   67  ls file*
+   68  ls *ile*
+   69  mv file4* Backup
+   70  mv flie* Projects/
+   71  tree
+   72  mv file* Projects
+   73  tree
+   74  mv file1 file1a
+   75  cd Projects/
+   76  mv file1 file1a
+   77  tree
+   78  cd >>
+   79  cd ..
+   80  ls 
+   81  rm -r Backup/
+   82  rm -r Projects/
+   83  ls
+   84  mkdir Business
+   85  ls
+   86  cd Business/
+   87  mkdir Payrol Accounts Staff
+   88  touch payrol1 payrol2 payrollastyear stafflist accountsyear1 accountsyear2
+   89  tree
+   90  mv payrol* Payrol/
+   91  tree
+   92  staff* Staff/
+   93  stafflist* Staff/
+   94  mv staff* Staff/
+   95  tree
+   96  mv account* Accounts/
+   97  tree
+   98  cd Payrol/
+   99  mkdir Backup
+  100  tree
+  101  mv payrollastyear* Backup/
+  102  tree
+  103  cd Backup/
+  104  mv payrollastyear payrollbackup
+  105  tree
+  106  c..
+  107  cd ..
+  108  tree
+  109  history
+  110  tree
+  111  cd Projeto
+  112  cd Projects/
+  113  ls
+  114  wsl -l -v
+  115  cd Projects
+  116  cd home
+  117  ls -la
+  118  cd 
+  119  cd Aulas-Linux-Devops/
+  120  history
+  121  cd Business/
+  122  tree
+  123  ls
+  124  cd Payrol/
+  125  git branch
+  126  touch notes.txt
+  127  cp notes.txt ../Staff/
+  128  cd ..
+  129  tree
+  130  git add.
+  131  git add .
+  132  status 
+  133  git status
+  134  history >exercicio-aula-03.txt
